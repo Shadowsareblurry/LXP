@@ -304,3 +304,5 @@ TODO
 #### Развертывание
 
 Ознакомьтесь со [статьёй](https://testdriven.io/blog/dockerizing-django-with-postgres-gunicorn-and-nginx) и реализуйте развертывание на сервере. Можете использовать [подборку бесплатных и условно-бесплатных сервисов](https://free-for.dev), собственный облачный VPS, либо [PythonAnywhere](https://pythonanywhere.com). При необходимости задействуйте файлы из директории `infra`
+#   L X P  
+ 
